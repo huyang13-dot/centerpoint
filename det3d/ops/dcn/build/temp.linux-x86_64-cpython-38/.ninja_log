@@ -1,0 +1,4 @@
+# ninja log v7
+1	30417	1768978746222377413	/data4/yuanhao/CenterPoint/det3d/ops/dcn/build/temp.linux-x86_64-cpython-38/src/deform_conv_cuda_kernel.o	dfec21b02f5abb85
+6	25585	1768986557509077238	/data7_server6/dh/CenterPoint/det3d/ops/dcn/build/temp.linux-x86_64-cpython-38/src/deform_conv_cuda_kernel.o	fd3775c2e5424693
+1	18010	1769511328	/data7_server6/dh/CenterPoint/det3d/ops/dcn/build/temp.linux-x86_64-cpython-38/src/deform_conv_cuda_kernel.o	ad5047ff409026b1

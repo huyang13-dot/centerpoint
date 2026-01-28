@@ -1,0 +1,5 @@
+# ninja log v7
+8	5306	1769514662467940570	/data7_server6/dh/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-3.8/src/iou3d_nms_kernel.o	86cd1ab9809e5cb8
+2	14157	1769514662467940570	/data7_server6/dh/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-3.8/src/iou3d_cpu.o	30e929f41ff398b7
+7	14381	1769514662467940570	/data7_server6/dh/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-3.8/src/iou3d_nms.o	48546cec2aee4a27
+8	25069	1769514662467940570	/data7_server6/dh/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-3.8/src/iou3d_nms_api.o	9a2b2d15816129f

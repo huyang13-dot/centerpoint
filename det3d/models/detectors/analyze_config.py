@@ -1,0 +1,1 @@
+FUSION_MODLE = "BEVformer"  #可以选择 "sum", "weighted_sum", "BEVformer"等后续续添加

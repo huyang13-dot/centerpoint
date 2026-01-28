@@ -1,0 +1,13 @@
+# ninja log v7
+2	5751	1768978615880702736	/data4/yuanhao/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-cpython-38/src/iou3d_nms_kernel.o	f8d188c4e2759160
+1	30127	1768978615880702736	/data4/yuanhao/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-cpython-38/src/iou3d_nms.o	cdcbf13e2c274910
+1	30328	1768978615880702736	/data4/yuanhao/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-cpython-38/src/iou3d_cpu.o	dd656713a2bd44f8
+2	30631	1768978615880702736	/data4/yuanhao/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-cpython-38/src/iou3d_nms_api.o	497670ad360961f9
+15	5641	1768986490747679119	/data7_server6/dh/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-cpython-38/src/iou3d_nms_kernel.o	91633257787abb89
+9	15089	1768986490747679119	/data7_server6/dh/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-cpython-38/src/iou3d_cpu.o	e528d1c15990ea26
+13	16041	1768986490747679119	/data7_server6/dh/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-cpython-38/src/iou3d_nms.o	867204b9c4c20328
+14	25614	1768986490747679119	/data7_server6/dh/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-cpython-38/src/iou3d_nms_api.o	1545d7cccaf87cf7
+2	3731	1769511255	/data7_server6/dh/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-cpython-38/src/iou3d_nms_kernel.o	c8248247256b0e52
+1	14333	1769511266	/data7_server6/dh/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-cpython-38/src/iou3d_cpu.o	a1ad4b289168e6
+1	14543	1769511266	/data7_server6/dh/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-cpython-38/src/iou3d_nms.o	e84b9848346b036b
+2	21833	1769511274	/data7_server6/dh/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-cpython-38/src/iou3d_nms_api.o	291400242d627983

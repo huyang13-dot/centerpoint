@@ -1,0 +1,112 @@
+running build_ext
+building 'deform_conv_cuda' extension
+Emitting ninja build file /data7_server6/dh/CenterPoint/det3d/ops/dcn/build/temp.linux-x86_64-cpython-38/build.ninja...
+Compiling objects...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+[1/1] c++ -MMD -MF /data7_server6/dh/CenterPoint/det3d/ops/dcn/build/temp.linux-x86_64-cpython-38/src/deform_conv_cuda.o.d -pthread -B /root/.conda/envs/centerpoint7/compiler_compat -Wno-unused-result -Wsign-compare -DNDEBUG -fwrapv -O2 -Wall -fPIC -O2 -isystem /root/.conda/envs/centerpoint7/include -fPIC -O2 -isystem /root/.conda/envs/centerpoint7/include -fPIC -DWITH_CUDA -I/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/include -I/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/include/torch/csrc/api/include -I/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/include/TH -I/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/include/THC -I/usr/local/cuda-11.1/include -I/root/.conda/envs/centerpoint7/include/python3.8 -c -c /data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp -o /data7_server6/dh/CenterPoint/det3d/ops/dcn/build/temp.linux-x86_64-cpython-38/src/deform_conv_cuda.o -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=deform_conv_cuda -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+FAILED: /data7_server6/dh/CenterPoint/det3d/ops/dcn/build/temp.linux-x86_64-cpython-38/src/deform_conv_cuda.o 
+c++ -MMD -MF /data7_server6/dh/CenterPoint/det3d/ops/dcn/build/temp.linux-x86_64-cpython-38/src/deform_conv_cuda.o.d -pthread -B /root/.conda/envs/centerpoint7/compiler_compat -Wno-unused-result -Wsign-compare -DNDEBUG -fwrapv -O2 -Wall -fPIC -O2 -isystem /root/.conda/envs/centerpoint7/include -fPIC -O2 -isystem /root/.conda/envs/centerpoint7/include -fPIC -DWITH_CUDA -I/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/include -I/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/include/torch/csrc/api/include -I/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/include/TH -I/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/include/THC -I/usr/local/cuda-11.1/include -I/root/.conda/envs/centerpoint7/include/python3.8 -c -c /data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp -o /data7_server6/dh/CenterPoint/det3d/ops/dcn/build/temp.linux-x86_64-cpython-38/src/deform_conv_cuda.o -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=deform_conv_cuda -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+In file included from /root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/include/ATen/Parallel.h:140:0,
+                 from /root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/include/torch/csrc/api/include/torch/utils.h:3,
+                 from /root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/include/torch/csrc/api/include/torch/nn/cloneable.h:5,
+                 from /root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/include/torch/csrc/api/include/torch/nn.h:3,
+                 from /root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/include/torch/csrc/api/include/torch/all.h:13,
+                 from /root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/include/torch/extension.h:4,
+                 from /data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp:4:
+/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/include/ATen/ParallelOpenMP.h:87:0: warning: ignoring #pragma omp parallel [-Wunknown-pragmas]
+ #pragma omp parallel for if ((end - begin) >= grain_size)
+ 
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp: In function ‘void shape_check(at::Tensor, at::Tensor, at::Tensor*, at::Tensor, int, int, int, int, int, int, int, int, int, int)’:
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp:66:3: error: ‘AT_CHECK’ was not declared in this scope
+   AT_CHECK(weight.ndimension() == 4,
+   ^~~~~~~~
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp:66:3: note: suggested alternative: ‘DCHECK’
+   AT_CHECK(weight.ndimension() == 4,
+   ^~~~~~~~
+   DCHECK
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp: In function ‘int deform_conv_forward_cuda(at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, int, int, int, int, int, int, int, int, int, int, int)’:
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp:194:3: error: ‘AT_CHECK’ was not declared in this scope
+   AT_CHECK((offset.size(0) == batchSize), "invalid batch size of offset");
+   ^~~~~~~~
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp:194:3: note: suggested alternative: ‘DCHECK’
+   AT_CHECK((offset.size(0) == batchSize), "invalid batch size of offset");
+   ^~~~~~~~
+   DCHECK
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp: In function ‘int deform_conv_backward_input_cuda(at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, int, int, int, int, int, int, int, int, int, int, int)’:
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp:301:3: error: ‘AT_CHECK’ was not declared in this scope
+   AT_CHECK((offset.size(0) == batchSize), 3, "invalid batch size of offset");
+   ^~~~~~~~
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp:301:3: note: suggested alternative: ‘DCHECK’
+   AT_CHECK((offset.size(0) == batchSize), 3, "invalid batch size of offset");
+   ^~~~~~~~
+   DCHECK
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp: In function ‘int deform_conv_backward_parameters_cuda(at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, int, int, int, int, int, int, int, int, int, int, float, int)’:
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp:417:3: error: ‘AT_CHECK’ was not declared in this scope
+   AT_CHECK((offset.size(0) == batchSize), "invalid batch size of offset");
+   ^~~~~~~~
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp:417:3: note: suggested alternative: ‘DCHECK’
+   AT_CHECK((offset.size(0) == batchSize), "invalid batch size of offset");
+   ^~~~~~~~
+   DCHECK
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp: In function ‘void modulated_deform_conv_cuda_forward(at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, int, int, int, int, int, int, int, int, int, int, bool)’:
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp:497:3: error: ‘AT_CHECK’ was not declared in this scope
+   AT_CHECK(input.is_contiguous(), "input tensor has to be contiguous");
+   ^~~~~~~~
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp:497:3: note: suggested alternative: ‘DCHECK’
+   AT_CHECK(input.is_contiguous(), "input tensor has to be contiguous");
+   ^~~~~~~~
+   DCHECK
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp: In function ‘void modulated_deform_conv_cuda_backward(at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, at::Tensor, int, int, int, int, int, int, int, int, int, int, bool)’:
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp:579:3: error: ‘AT_CHECK’ was not declared in this scope
+   AT_CHECK(input.is_contiguous(), "input tensor has to be contiguous");
+   ^~~~~~~~
+/data7_server6/dh/CenterPoint/det3d/ops/dcn/src/deform_conv_cuda.cpp:579:3: note: suggested alternative: ‘DCHECK’
+   AT_CHECK(input.is_contiguous(), "input tensor has to be contiguous");
+   ^~~~~~~~
+   DCHECK
+ninja: build stopped: subcommand failed.
+Traceback (most recent call last):
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/utils/cpp_extension.py", line 1666, in _run_ninja_build
+    subprocess.run(
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/subprocess.py", line 516, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['ninja', '-v']' returned non-zero exit status 1.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "setup.py", line 4, in <module>
+    setup(
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/setuptools/__init__.py", line 117, in setup
+    return distutils.core.setup(**attrs)
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/setuptools/_distutils/core.py", line 183, in setup
+    return run_commands(dist)
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/setuptools/_distutils/core.py", line 199, in run_commands
+    dist.run_commands()
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/setuptools/_distutils/dist.py", line 954, in run_commands
+    self.run_command(cmd)
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/setuptools/dist.py", line 999, in run_command
+    super().run_command(command)
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/setuptools/_distutils/dist.py", line 973, in run_command
+    cmd_obj.run()
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/setuptools/command/build_ext.py", line 98, in run
+    _build_ext.run(self)
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/setuptools/_distutils/command/build_ext.py", line 359, in run
+    self.build_extensions()
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/utils/cpp_extension.py", line 709, in build_extensions
+    build_ext.build_extensions(self)
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/setuptools/_distutils/command/build_ext.py", line 476, in build_extensions
+    self._build_extensions_serial()
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/setuptools/_distutils/command/build_ext.py", line 502, in _build_extensions_serial
+    self.build_extension(ext)
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/setuptools/command/build_ext.py", line 263, in build_extension
+    _build_ext.build_extension(self, ext)
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/setuptools/_distutils/command/build_ext.py", line 557, in build_extension
+    objects = self.compiler.compile(
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/utils/cpp_extension.py", line 530, in unix_wrap_ninja_compile
+    _write_ninja_file_and_compile_objects(
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/utils/cpp_extension.py", line 1355, in _write_ninja_file_and_compile_objects
+    _run_ninja_build(
+  File "/root/.conda/envs/centerpoint7/lib/python3.8/site-packages/torch/utils/cpp_extension.py", line 1682, in _run_ninja_build
+    raise RuntimeError(message) from e
+RuntimeError: Error compiling objects for extension

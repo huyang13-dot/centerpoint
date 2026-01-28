@@ -1,0 +1,5 @@
+# ninja log v5
+1	3791	1752308199594815653	/data4/yuanhao/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-3.6/src/iou3d_nms_kernel.o	42f704f10941f36
+0	13094	1752308208898687876	/data4/yuanhao/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-3.6/src/iou3d_cpu.o	e05f2f34e8245f3b
+1	13538	1752308209342681778	/data4/yuanhao/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-3.6/src/iou3d_nms.o	dd354604386efe64
+1	22255	1752308218046562240	/data4/yuanhao/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-3.6/src/iou3d_nms_api.o	7f737a905cd8c6ef
